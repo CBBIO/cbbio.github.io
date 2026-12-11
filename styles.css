@@ -96,15 +96,16 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 
 /* ---------- Tiles row (Research / Team / Publications) ---------- */
 .tiles-section{background:var(--cream);padding:70px 0 0}
-.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
-.tile{display:flex;flex-direction:column;justify-content:flex-end;min-height:240px;padding:32px;border-radius:var(--r-tile);color:var(--white);text-decoration:none;position:relative;overflow:hidden;box-shadow:var(--shadow);transition:transform .3s,box-shadow .3s}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.tile{display:flex;flex-direction:column;justify-content:flex-end;min-height:170px;padding:26px;border-radius:var(--r-tile);color:var(--white);text-decoration:none;position:relative;overflow:hidden;box-shadow:var(--shadow);transition:transform .3s,box-shadow .3s}
 .tile:hover{transform:translateY(-6px);color:var(--white);box-shadow:0 26px 50px -24px rgba(83,81,126,.6)}
 .tile::before{content:"";position:absolute;width:220px;height:220px;border-radius:50%;right:-60px;top:-70px;background:rgba(255,255,255,.18)}
 .tile-teal{background:linear-gradient(180deg,var(--teal) 0%,var(--teal-fill) 62%)}
 .tile-coral{background:linear-gradient(180deg,var(--coral) 0%,var(--coral-fill) 62%)}
+.tile-indigo{background:linear-gradient(180deg,#7a78a8 0%,var(--indigo) 62%)}
 .tile-ochre{background:linear-gradient(180deg,var(--ochre) 0%,var(--ochre-fill) 62%)}
-.tile-title{font:800 38px/1.1 var(--sans)}
-.tile-sub{font:500 17px var(--alt);opacity:.95;margin-top:6px}
+.tile-title{font:800 30px/1.1 var(--sans)}
+.tile-sub{font:500 16px var(--alt);opacity:.95;margin-top:6px}
 .tile-sub::after{content:" →";transition:margin .25s}
 .tile:hover .tile-sub::after{margin-left:6px}
 
@@ -128,10 +129,6 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 .research-rows{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:60px}
 .research-row{background:var(--white);border-radius:0 30px 0 30px;padding:38px 32px 34px;box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .3s}
 .research-row:hover{transform:translateY(-5px)}
-.item-number{display:inline-grid;place-items:center;width:52px;height:52px;border-radius:50%;font:800 17px var(--sans);color:var(--white);margin-bottom:24px}
-.research-row:nth-child(1) .item-number{background:var(--teal-fill)}
-.research-row:nth-child(2) .item-number{background:var(--coral-fill)}
-.research-row:nth-child(3) .item-number{background:var(--ochre-fill)}
 .research-row h3{font-size:27px;line-height:1.22;color:var(--indigo)}
 .research-row p{color:var(--muted);font-size:16.5px}
 .research-keywords{margin-top:auto;padding-top:16px;border-top:2px solid var(--lilac);font:500 14px/1.5 var(--alt);color:var(--mauve-deep)}
@@ -301,7 +298,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
    Responsive
    ===================================================================== */
 @media(max-width:1020px){
-  .research-rows{grid-template-columns:1fr}
+  .tiles{grid-template-columns:repeat(2,1fr)}  .research-rows{grid-template-columns:1fr}
   .people-grid{grid-template-columns:repeat(3,1fr)}
   .feature-grid,.bio-grid{grid-template-columns:1fr;gap:40px}
   .footer-inner{grid-template-columns:1fr 1fr}
